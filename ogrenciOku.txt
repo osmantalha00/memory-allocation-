@@ -1,0 +1,11 @@
+Ogrenci Adi: Eymen
+Ogrenci Soyadi: Fatih
+Bolumu: Insaat
+Ortalama: 80.00
+Aldigi Ders Sayisi: 5
+Aldigi Dersler:
+Ders 1: Matematik, Kredi: 4, Puan: 85
+Ders 2: Fizik, Kredi: 3, Puan: 72
+Ders 3: Kimya, Kredi: 5, Puan: 88
+Ders 4: Biyoloji, Kredi: 4, Puan: 90
+Ders 5: Tarih, Kredi: 3, Puan: 65
